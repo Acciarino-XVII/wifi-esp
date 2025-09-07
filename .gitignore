@@ -1,0 +1,15 @@
+#build directory
+/build
+/sdkconfig
+/sdkconfig.old
+
+#VSCODE / Clion settings
+.vscode/
+.idea/
+
+#FILE TEMPORANEI
+*.pyc
+__pycache__/
+
+#secretfile
+/main/secret.h
